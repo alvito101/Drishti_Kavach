@@ -45,6 +45,7 @@ outputs/
 camera_captures/
 previews/
 *.log
+*.drawio
 
 # Project Prep & Working Notes
 ppt_prep.md
@@ -54,6 +55,9 @@ FULL_DOCUMENTATION.md
 
 # Research & Literature Artifacts
 research_paper/
+paper_publication/
+major_project_review/
+KSCST - 50th Series - Project Proposal/
 
 # LaTeX Intermediate Build Artifacts
 *.aux
